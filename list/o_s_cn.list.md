@@ -353,4 +353,4 @@
 | 347 | Yanbian Cinese Comprehensive Channel [Not 24/7] | srs.iybtv.cn | <https://srs.iybtv.cn/video/YBTV11/index.m3u8> |
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 
-Updated at **Thu Dec 03 2026 14:32:23 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 04 2026 08:52:04 GMT+0000 (Coordinated Universal Time)**
